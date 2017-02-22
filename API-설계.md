@@ -12,4 +12,9 @@
 
 # /chat/:id/say
 
-새로 채팅방을 만들어서 /chat/:id 로 redirection 된다. delete 의 경우에는 member 가 하나도 없어질 경우 자동 delete 된다.
+말한다.
+
+## 기타
+
+delete 의 경우에는 member 가 하나도 없어질 경우 자동 delete 된다.
+
