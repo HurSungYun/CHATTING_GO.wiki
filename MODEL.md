@@ -8,11 +8,13 @@ _room 은 base64 인코딩이든 뭐든 INT보다 큰 값을 할 계획이다. I
 
 # Message
 
-* 몰라 : TimeStamp
+* String : chatroom
+
+* String : nick
 
 * String : Message
 
-* String : nick
+* 몰라 : TimeStamp
 
 # CHATROOM
 
