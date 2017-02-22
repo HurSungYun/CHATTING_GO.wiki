@@ -6,6 +6,14 @@
 
 _room 은 base64 인코딩이든 뭐든 INT보다 큰 값을 할 계획이다. INT 는 너무 작다._
 
+# Message
+
+* 몰라 : TimeStamp
+
+* String : Message
+
+* String : nick
+
 # CHATROOM
 
 * String : title
@@ -13,5 +21,7 @@ _room 은 base64 인코딩이든 뭐든 INT보다 큰 값을 할 계획이다. I
 * []*User : members
 
 * Long : numOfMsg
+
+* []Msg : asdfs // 일정 갯수만 저장
 
 ```여기서 문제점 -> message를 어떻게 구조화하지```
