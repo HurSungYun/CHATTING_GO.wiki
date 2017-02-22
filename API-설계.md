@@ -12,7 +12,7 @@
 
 # /chat/:id/say
 
-말한다.
+timestamp message 말한다.
 
 ## 기타
 
