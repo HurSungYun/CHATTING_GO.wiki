@@ -8,6 +8,6 @@ Golang 으로 만드는 채팅 서버
 
 3. 채팅 기록 저장 ( 나갔다 들어와도 채팅 기록 유지, 저장에는 REDIS 사용 )
 
-4. POLLING 사용 금지 (PUSH 사용)
+4. POLLING 사용 금지 (PUSH 사용) [참고](https://en.wikipedia.org/wiki/HTTP/2_Server_Push)
 
 5. USER REGISTER 는 필요없음. 그냥 ID 만 치면 들어갈 수 있도록
