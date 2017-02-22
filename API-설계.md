@@ -1,6 +1,6 @@
 # /
 
-처음에 접속하는 곳. 접속할 때 ID 를 받는다. 그 후 /chat 으로 redirection.
+처음에 접속하는 곳. 접속할 때 Nickname 을 받는다. 그 후 /chat 으로 redirection.
 
 # /chat
 
