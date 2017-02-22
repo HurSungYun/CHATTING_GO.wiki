@@ -1,5 +1,3 @@
-# GO CHAT
-
 Golang 으로 만드는 채팅 서버
 
 ## SPEC
