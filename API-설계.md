@@ -10,8 +10,6 @@
 
 실제 채팅이 이루어지는 곳 PUSH 를 써야 하는데 어떻게 쓸 지 모르겠다.
 
-# /chat/:id/say
-
 timestamp message 말한다.
 
 ## 기타
