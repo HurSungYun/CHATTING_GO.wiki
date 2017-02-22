@@ -18,6 +18,8 @@ _room 은 base64 인코딩이든 뭐든 INT보다 큰 값을 할 계획이다. I
 
 # CHATROOM
 
+* String : id
+
 * String : title
 
 * []*User : members
