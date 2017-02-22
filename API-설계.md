@@ -16,4 +16,4 @@ ID 를 입력받음. ID를 입력하고 전송하면 ID 및 Session 이 만들�
 
 # /chat/create
 
-새로 채팅방을 만들어서 /chat/:id 로 redirection 된다.
+새로 채팅방을 만들어서 /chat/:id 로 redirection 된다. delete 의 경우에는 member 가 하나도 없어질 경우 자동 delete 된다.
