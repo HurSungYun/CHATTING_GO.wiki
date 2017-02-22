@@ -16,7 +16,7 @@
 
 * Leave ( params : User ) // 실제로 언제 Leave 시킬 진 모르겠다.
 
-* getMessage ( params : Message )
+* getMessage ( params : Message ) // Message를 실제로 받는다.
 
 * getOlderMessage ( params : time.Time, offset )
 
